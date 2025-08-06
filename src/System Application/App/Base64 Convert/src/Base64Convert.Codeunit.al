@@ -28,6 +28,11 @@ codeunit 4110 "Base64 Convert"
         exit(Base64ConvertImpl.ToBase64(String));
     end;
 
+    procedure ToBase64ByRishi(String: Text): Text
+    begin
+        exit(Base64ConvertImpl.ToBase64(String));
+    end;
+
     /// <summary>
     /// Converts the value of the input secret string to its equivalent secret string representation that is encoded with base-64 digits.
     /// </summary>
